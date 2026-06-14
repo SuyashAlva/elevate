@@ -1,15 +1,15 @@
 {
   "expo": {
-    "name": "Cupi Reset",
-    "slug": "cupi-reset",
+    "name": "Elevate",
+    "slug": "elevate",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
-    "scheme": "cupireset",
+    "scheme": "elevate",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.cupireset.app"
+      "bundleIdentifier": "com.elevate.app"
     },
     "android": {
       "adaptiveIcon": {
@@ -18,7 +18,7 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "package": "com.cupireset.app"
+      "package": "com.elevate.app"
     },
     "web": {
       "favicon": "./assets/favicon.png",
